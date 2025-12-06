@@ -1,0 +1,5 @@
+Flask==2.3.3
+tensorflow
+Pillow
+numpy
+scikit-learn
